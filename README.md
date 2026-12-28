@@ -21,14 +21,27 @@ https://add03141-spec.github.io/ming-tech-store/
 4. **Developer & SEO Micro-Tools Source Pack** — $12 USD (One-time purchase, instant `.zip` download via Polar.sh)  
    Checkout: https://buy.polar.sh/polar_cl_QQjOkl6DsPyU0zwI9EKdDScngGVjwhEhG5ifN1MYVbF
 
+### Design Templates (No-Code)
+
+5. **Minimalist Pinterest Pin & Social Media Template Kit** — $14 USD (One-time purchase, instant `.zip` download via Polar.sh, MIT / commercial license)  
+   Checkout: https://buy.polar.sh/polar_cl_lVn1bNyoylQRG6zCMFRQub1DjKlIZdHS4LMyA2IWtLZ  
+   Preview: `assets/pins/pinterest-template-kit-14.jpg`
+
+### Productivity & Creator Tools
+
+6. **Solo Creator & Digital Product Launch OS** — $15 USD (One-time purchase, instant `.zip` download via Polar.sh, commercial and personal use license)  
+   Checkout: https://buy.polar.sh/polar_cl_fJ9jEkKgaECBAg2KgUcKw7ATCB6IGwQ8oWzTu3tEOvL  
+   Preview: `assets/pins/solo-creator-launch-os-15.jpg`
+
 ## Structure
 
-- `index.html` — Responsive landing page (brand header, hero, 4 product showcase cards in two categories with Polar.sh checkout links, highlights, FAQ, footer)
+- `index.html` — Responsive landing page (brand header, hero, 6 product showcase cards in four categories with Polar.sh checkout links, Pin Preview Gallery (8 images), highlights, FAQ, footer)
 - `css/style.css` — Warm Editorial Paper & Deep Ink design system matching the sister sites, mobile-first for Pinterest traffic
 - `js/main.js` — Minimal mobile menu toggle and copyright year helper
 - `favicon.svg` — Brand SVG favicon
 - `robots.txt` & `sitemap.xml` — Basic SEO files
 - `.nojekyll` — Direct static serving on GitHub Pages
+- `assets/pins/` — All eight Pin images (self-contained)
 
 ## Deployment
 
