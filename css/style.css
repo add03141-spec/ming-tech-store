@@ -1033,3 +1033,129 @@ code {
     padding: 0.85rem 1.1rem 1.05rem;
   }
 }
+
+/* ==========================================================================
+   Pinterest Pin previews on product cards + Pin Preview Gallery
+   ========================================================================== */
+
+.product-visual.product-pin {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding: 1.5rem 1.5rem 0;
+  background: var(--bg-subtle);
+  overflow: hidden;
+}
+
+.product-visual.visual-ai.product-pin {
+  background: linear-gradient(180deg, #e3efe6 0%, #ece9dc 100%);
+}
+
+.product-visual.visual-web.product-pin {
+  background: linear-gradient(180deg, #edf4f8 0%, #ece9dc 100%);
+}
+
+.product-pin img {
+  display: block;
+  width: 100%;
+  max-width: 330px;
+  height: auto;
+  aspect-ratio: 2 / 3;
+  object-fit: contain;
+  border: 1px solid var(--border-strong);
+  border-bottom: 0;
+  border-radius: 12px 12px 0 0;
+  box-shadow: var(--shadow-lg);
+  transition: transform 0.25s var(--ease);
+}
+
+.product-pin:hover img {
+  transform: translateY(-4px);
+}
+
+.pins-section {
+  padding: 3.25rem 0;
+  background: var(--bg-subtle);
+  border-top: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.pins-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 1.1rem;
+}
+
+.pin-item {
+  min-width: 0;
+}
+
+.pin-link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  color: var(--ink-primary);
+  transition: transform 0.22s var(--ease), box-shadow 0.22s var(--ease);
+}
+
+.pin-link:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  color: var(--brand-primary);
+}
+
+.pin-link img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 3;
+  object-fit: contain;
+  background: var(--bg-page);
+}
+
+.pin-caption {
+  display: block;
+  padding: 0.65rem 0.7rem 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.35;
+  border-top: 1px solid var(--border-light);
+}
+
+@media (max-width: 1100px) {
+  .pins-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .product-visual.product-pin {
+    padding: 1.15rem 1.15rem 0;
+  }
+
+  .product-pin img {
+    max-width: 290px;
+  }
+
+  .pins-section {
+    padding: 2.5rem 0;
+  }
+
+  .pins-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.9rem;
+  }
+
+  .pin-caption {
+    font-size: 0.76rem;
+  }
+}
