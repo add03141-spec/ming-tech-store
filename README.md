@@ -32,6 +32,9 @@ https://add03141-spec.github.io/ming-tech-store/
 10. **Brand Identity Kit Template Set** — $14 USD (One-time purchase, instant `.zip` download via Polar.sh, MIT / commercial license; 49 files)  
    Checkout: https://buy.polar.sh/polar_cl_ceo7MWUUhIFZHScE6qYLjkL05UN6TLrj6jXWz30PAnE  
    Preview: `assets/pins/brand-identity-kit-14.jpg`
+12. **Business Card, Letterhead & Invoice Template Set** — $14 USD (One-time purchase, instant `.zip` download via Polar.sh, MIT / commercial license; 47 files)  
+   Checkout: https://buy.polar.sh/polar_cl_FNbPRYs3VZ3Gtk2oAwTPkXObM1lcivPZgGNEb3IcKsd  
+   Preview: `assets/pins/business-stationery-14.jpg`
 
 ### Productivity & Creator Tools
 
@@ -47,16 +50,19 @@ https://add03141-spec.github.io/ming-tech-store/
 9. **2027 Personal Budget & Debt Payoff Planner** — $15 USD (One-time purchase, instant `.zip` download via Polar.sh, commercial and personal use license; no resale or redistribution of the files; 18 files; planning tool, not financial advice)  
    Checkout: https://buy.polar.sh/polar_cl_2UFYG9ugbieLyyv3L77XrQp2oh8Yr1zm33Hq70nUbsV  
    Preview: `assets/pins/budget-debt-planner-15.jpg`
+11. **Freelancer Bookkeeping & Tax Savings Spreadsheet** — $15 USD (One-time purchase, instant `.zip` download via Polar.sh, commercial and personal use license; no resale or redistribution of the files; 21 files; planning tool, not financial or tax advice)  
+   Checkout: https://buy.polar.sh/polar_cl_bTgXjtK63CqY3okLdMgcfP3AuTLllKG6bavaN2P9cA7  
+   Preview: `assets/pins/freelancer-tax-tracker-15.jpg`
 
 ## Structure
 
-- `index.html` — Responsive landing page (brand header, hero, 10 product showcase cards in five categories with Polar.sh checkout links, Pin Preview Gallery (12 images), highlights, FAQ, footer)
+- `index.html` — Responsive landing page (brand header, hero, 12 product showcase cards in five categories with Polar.sh checkout links, Pin Preview Gallery (14 images), highlights, FAQ, footer)
 - `css/style.css` — Warm Editorial Paper & Deep Ink design system matching the sister sites, mobile-first for Pinterest traffic
 - `js/main.js` — Minimal mobile menu toggle and copyright year helper
 - `favicon.svg` — Brand SVG favicon
 - `robots.txt` & `sitemap.xml` — Basic SEO files
 - `.nojekyll` — Direct static serving on GitHub Pages
-- `assets/pins/` — All twelve Pin images (self-contained)
+- `assets/pins/` — All fourteen Pin images (self-contained)
 
 ## Deployment
 
