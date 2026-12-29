@@ -29,6 +29,9 @@ https://add03141-spec.github.io/ming-tech-store/
 7. **Digital Product Mockup & Store Cover Template Kit** — $14 USD (One-time purchase, instant `.zip` download via Polar.sh, MIT / commercial license)  
    Checkout: https://buy.polar.sh/polar_cl_O5EhGNHS46O470I15LeoQTUASH7nqyZgeaxtG4Mk0qe  
    Preview: `assets/pins/product-mockup-cover-kit-14.jpg`
+10. **Brand Identity Kit Template Set** — $14 USD (One-time purchase, instant `.zip` download via Polar.sh, MIT / commercial license; 49 files)  
+   Checkout: https://buy.polar.sh/polar_cl_ceo7MWUUhIFZHScE6qYLjkL05UN6TLrj6jXWz30PAnE  
+   Preview: `assets/pins/brand-identity-kit-14.jpg`
 
 ### Productivity & Creator Tools
 
@@ -39,15 +42,21 @@ https://add03141-spec.github.io/ming-tech-store/
    Checkout: https://buy.polar.sh/polar_cl_A9AiYnl0QqYkP7HLuXgwSBIqjZYtj8EEYFmZN4gPUdZ  
    Preview: `assets/pins/email-growth-os-15.jpg`
 
+### Finance Planners
+
+9. **2027 Personal Budget & Debt Payoff Planner** — $15 USD (One-time purchase, instant `.zip` download via Polar.sh, commercial and personal use license; no resale or redistribution of the files; 18 files; planning tool, not financial advice)  
+   Checkout: https://buy.polar.sh/polar_cl_2UFYG9ugbieLyyv3L77XrQp2oh8Yr1zm33Hq70nUbsV  
+   Preview: `assets/pins/budget-debt-planner-15.jpg`
+
 ## Structure
 
-- `index.html` — Responsive landing page (brand header, hero, 8 product showcase cards in four categories with Polar.sh checkout links, Pin Preview Gallery (10 images), highlights, FAQ, footer)
+- `index.html` — Responsive landing page (brand header, hero, 10 product showcase cards in five categories with Polar.sh checkout links, Pin Preview Gallery (12 images), highlights, FAQ, footer)
 - `css/style.css` — Warm Editorial Paper & Deep Ink design system matching the sister sites, mobile-first for Pinterest traffic
 - `js/main.js` — Minimal mobile menu toggle and copyright year helper
 - `favicon.svg` — Brand SVG favicon
 - `robots.txt` & `sitemap.xml` — Basic SEO files
 - `.nojekyll` — Direct static serving on GitHub Pages
-- `assets/pins/` — All ten Pin images (self-contained)
+- `assets/pins/` — All twelve Pin images (self-contained)
 
 ## Deployment
 
