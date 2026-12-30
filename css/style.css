@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Ming Tech Digital Store — Warm Editorial Paper & Deep Ink Design System
+   Ming Tech — Warm Editorial Paper & Deep Ink Design System
    Pure Vanilla CSS3 · Zero Dependencies · Mobile-First for Pinterest Traffic
    ========================================================================== */
 
@@ -28,9 +28,9 @@
   --badge-web-bg: #edf4f8;
   --badge-web-border: #c5d9e5;
 
-  --cta-bg: #D97706;
-  --cta-hover: #B45309;
-  --cta-active: #92400E;
+  --cta-bg: #B45309;
+  --cta-hover: #92400E;
+  --cta-active: #78350F;
   --cta-text: #ffffff;
 
   --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
@@ -175,9 +175,10 @@ code {
 .brand-sub {
   font-family: var(--font-sans);
   font-weight: 500;
-  font-size: 0.88rem;
+  display: block;
+  font-size: 0.75rem;
   color: var(--ink-muted);
-  margin-left: 0.15rem;
+  letter-spacing: 0.02em;
 }
 
 .site-nav {
@@ -838,6 +839,11 @@ code {
   color: #e3efe6;
 }
 
+.footer-brand .brand-sub {
+  color: #b5c3bc;
+  margin-top: 0.15rem;
+}
+
 .footer-desc {
   font-size: 0.9rem;
   color: #b5c3bc;
@@ -925,8 +931,7 @@ code {
   }
 
   .brand-sub {
-    display: inline;
-    font-size: 0.8rem;
+    font-size: 0.72rem;
   }
 
   .mobile-menu-btn {
