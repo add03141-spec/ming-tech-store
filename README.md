@@ -68,16 +68,25 @@ https://add03141-spec.github.io/ming-tech-store/
 16. **Spring Garden Paper Doll Dress-Up Kit** — $8 USD (One-time purchase, instant `.zip` download via Polar.sh, commercial and personal use; no resale, sharing, sublicensing, or redistribution of the digital files themselves; 13 files)  
    Checkout: https://buy.polar.sh/polar_cl_NklzwEEHUzG6keLUSr4cX2X4l0XOSZL7csFSf1V3Rte  
    Preview: `assets/pins/spring-paper-doll-8.jpg`
+17. **Spring Wedding Watercolor Floral Clipart Bundle** — $11 USD (One-time purchase, instant `.zip` download via Polar.sh, commercial and personal use for wedding stationery, cards, stickers, print-on-demand goods, packaging, and client designs; no resale, sharing, sublicensing, or redistribution of the digital clipart files themselves; 30 files)  
+   Checkout: https://buy.polar.sh/polar_cl_MXF3Uxckhb1BcEi1bZ6BNhw7uXym7mb6ZN8Q00OM4fP  
+   Preview: `assets/pins/spring-wedding-watercolor-floral-clipart-11.jpg`
+
+### Fonts & Typography
+
+18. **Linden Serif — Editorial Display Font Family** — $12 USD (One-time purchase, instant `.zip` download via Polar.sh, commercial and personal use for unlimited personal and client projects, logos, print goods, merchandise, and website or app embedding; no resale, sharing, sublicensing, or redistribution of the font files themselves; 13 files)  
+   Checkout: https://buy.polar.sh/polar_cl_THaQ4NubK86vuB1AZCfHTg8aIwVEFf8A6ZpXo3qNhfA  
+   Preview: `assets/pins/linden-serif-editorial-font-family-12.jpg`
 
 ## Structure
 
-- `index.html` — Responsive landing page (brand header, hero, 17 product showcase cards in six categories with Polar.sh checkout links, Pin Preview Gallery (18 images), highlights, FAQ, footer)
+- `index.html` — Responsive landing page (brand header, hero, 19 product showcase cards in seven categories with Polar.sh checkout links, Pin Preview Gallery (20 images), highlights, FAQ, footer)
 - `css/style.css` — Warm Editorial Paper & Deep Ink design system matching the sister sites, mobile-first for Pinterest traffic
 - `js/main.js` — Minimal mobile menu toggle and copyright year helper
 - `favicon.svg` — Brand SVG favicon
 - `robots.txt` & `sitemap.xml` — Basic SEO files
 - `.nojekyll` — Direct static serving on GitHub Pages
-- `assets/pins/` — All eighteen Pin images (self-contained)
+- `assets/pins/` — All twenty Pin images (self-contained)
 
 ## Deployment
 
