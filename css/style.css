@@ -1164,3 +1164,31 @@ code {
     font-size: 0.76rem;
   }
 }
+
+/* --- Design optimization pass (2026-12-31): category nav, trust strip,
+   focus visibility, tap targets, spacing hierarchy --- */
+:focus-visible { outline: 3px solid #B45309; outline-offset: 3px; border-radius: 6px; }
+.product-category, .products-section, .pins-section, .faq-section { scroll-margin-top: 96px; }
+.trust-strip { background: #e3efe6; border-top: 1px solid #c9dccf; border-bottom: 1px solid #c9dccf; }
+.trust-strip-inner { display: grid; gap: 10px; padding-top: 18px; padding-bottom: 18px; }
+.trust-strip p { margin: 0; display: flex; flex-direction: column; gap: 2px; font-size: 0.94rem; color: #43524a; }
+.trust-strip strong { color: #123524; font-size: 0.98rem; }
+.category-nav { margin: 0 0 2.2rem; }
+.category-nav-label { margin: 0 0 0.6rem; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #1B4332; }
+.category-nav ul { list-style: none; margin: 0; padding: 2px 2px 8px; display: flex; gap: 8px; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: thin; }
+.category-nav li { flex: none; }
+.category-nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 16px; border: 1.5px solid #c4bda4; border-radius: 999px; background: #fff; color: #17251e; font-weight: 600; font-size: 0.92rem; text-decoration: none; white-space: nowrap; }
+.category-nav a:hover { border-color: #1B4332; background: #e3efe6; color: #123524; }
+.nav-link { min-height: 44px; display: inline-flex; align-items: center; }
+.footer-links a { display: inline-flex; align-items: center; min-height: 44px; }
+.section-header { margin-bottom: 1.6rem; }
+.product-category + .product-category { margin-top: 3.4rem; }
+@media (min-width: 720px) {
+  .trust-strip-inner { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+  .category-nav ul { flex-wrap: wrap; overflow-x: visible; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .product-card { transition: none; }
+  .product-card:hover { transform: none; }
+}
