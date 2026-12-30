@@ -62,16 +62,22 @@ https://add03141-spec.github.io/ming-tech-store/
 14. **Vintage Botanical Junk Journal Printable Kit** — $12 USD (One-time purchase, instant `.zip` download via Polar.sh, commercial and personal use for your own crafts and client designs; no resale, sharing, sublicensing, or redistribution of the files themselves; 24 files)  
    Checkout: https://buy.polar.sh/polar_cl_DBo6E86aRFYarhIZYPIQC7nCMJX8AjngygMwT2JDS73  
    Preview: `assets/pins/vintage-botanical-ephemera-12.jpg`
+15. **Kyoto Sakura Teahouse 3D Paper Diorama Kit** — $9 USD (One-time purchase, instant `.zip` download via Polar.sh, commercial and personal use; no resale, sharing, sublicensing, or redistribution of the digital files themselves; 13 files)  
+   Checkout: https://buy.polar.sh/polar_cl_LdxLNzBOU6HOAhMCtVushyjGSo5H79f4QvO3a2eANyW  
+   Preview: `assets/pins/kyoto-teahouse-diorama-9.jpg`
+16. **Spring Garden Paper Doll Dress-Up Kit** — $8 USD (One-time purchase, instant `.zip` download via Polar.sh, commercial and personal use; no resale, sharing, sublicensing, or redistribution of the digital files themselves; 13 files)  
+   Checkout: https://buy.polar.sh/polar_cl_NklzwEEHUzG6keLUSr4cX2X4l0XOSZL7csFSf1V3Rte  
+   Preview: `assets/pins/spring-paper-doll-8.jpg`
 
 ## Structure
 
-- `index.html` — Responsive landing page (brand header, hero, 14 product showcase cards in six categories with Polar.sh checkout links, Pin Preview Gallery (16 images), highlights, FAQ, footer)
+- `index.html` — Responsive landing page (brand header, hero, 17 product showcase cards in six categories with Polar.sh checkout links, Pin Preview Gallery (18 images), highlights, FAQ, footer)
 - `css/style.css` — Warm Editorial Paper & Deep Ink design system matching the sister sites, mobile-first for Pinterest traffic
 - `js/main.js` — Minimal mobile menu toggle and copyright year helper
 - `favicon.svg` — Brand SVG favicon
 - `robots.txt` & `sitemap.xml` — Basic SEO files
 - `.nojekyll` — Direct static serving on GitHub Pages
-- `assets/pins/` — All sixteen Pin images (self-contained)
+- `assets/pins/` — All eighteen Pin images (self-contained)
 
 ## Deployment
 
