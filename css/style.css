@@ -11,7 +11,7 @@
 
   --ink-primary: #17251e;
   --ink-secondary: #43524a;
-  --ink-muted: #6b7a70;
+  --ink-muted: #52625a;
 
   --border-light: #ded9c8;
   --border-strong: #c4bda4;
@@ -59,6 +59,7 @@
 html {
   font-size: 16px;
   scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-height) + 16px);
   -webkit-text-size-adjust: 100%;
 }
 
@@ -280,14 +281,14 @@ code {
 .btn-cta {
   background: var(--cta-bg);
   color: var(--cta-text);
-  box-shadow: 0 2px 6px rgba(217, 119, 6, 0.25);
+  box-shadow: 0 2px 6px rgba(23, 37, 30, 0.18);
 }
 
 .btn-cta:hover {
   background: var(--cta-hover);
   color: var(--cta-text);
   transform: translateY(-1px);
-  box-shadow: 0 6px 14px rgba(180, 83, 9, 0.28);
+  box-shadow: 0 6px 14px rgba(23, 37, 30, 0.22);
 }
 
 .btn-cta:active {
@@ -622,8 +623,8 @@ code {
 
 .pain-point {
   background: var(--bg-page);
-  border-left: 3px solid var(--brand-primary);
-  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-sm);
   padding: 0.85rem 1rem;
   font-size: 0.92rem;
   color: var(--ink-secondary);
@@ -1192,3 +1193,28 @@ code {
   .product-card { transition: none; }
   .product-card:hover { transform: none; }
 }
+
+/* --- Impeccable polish pass: Cozy Corner card parity, kept within the shared Ming Tech brand --- */
+.product-card[aria-labelledby="cozy-corner-design-bundle-title"] > :not(a):not(ul) { margin-left: 1.65rem; margin-right: 1.65rem; }
+.product-card[aria-labelledby="cozy-corner-design-bundle-title"] > ul { margin-left: 1.65rem; margin-right: 1.65rem; padding-left: 1.2rem; }
+.product-card[aria-labelledby="cozy-corner-design-bundle-title"] > .product-category { margin-top: 1.5rem; margin-bottom: 0.35rem; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--brand-primary); }
+.product-card[aria-labelledby="cozy-corner-design-bundle-title"] > h3 { margin-top: 0; margin-bottom: 0.5rem; }
+.product-card[aria-labelledby="cozy-corner-design-bundle-title"] > .product-price { margin-top: 0; margin-bottom: 0.9rem; font-weight: 600; color: var(--ink-secondary); }
+.product-card[aria-labelledby="cozy-corner-design-bundle-title"] > p:not(.product-category):not(.product-price):not(.checkout-note) { margin-top: 0; margin-bottom: 0.85rem; font-size: 0.93rem; line-height: 1.55; color: var(--ink-secondary); }
+.product-card[aria-labelledby="cozy-corner-design-bundle-title"] > ul { margin-top: 0; margin-bottom: 1.4rem; display: flex; flex-direction: column; gap: 0.5rem; font-size: 0.93rem; line-height: 1.5; color: var(--ink-secondary); flex: 1; }
+.product-card[aria-labelledby="cozy-corner-design-bundle-title"] > .buy-button {
+  display: flex; align-items: center; justify-content: center;
+  width: 100%; min-height: 54px; margin: auto 0 0;
+  padding: 0.8rem 1.4rem; border-radius: 10px;
+  background: var(--cta-bg); color: var(--cta-text);
+  font-family: var(--font-sans); font-size: 1.05rem; font-weight: 700; line-height: 1.2;
+  text-decoration: none; text-align: center;
+  box-shadow: 0 2px 6px rgba(23, 37, 30, 0.18);
+  transition: background-color 0.18s var(--ease), transform 0.18s var(--ease);
+}
+.product-card[aria-labelledby="cozy-corner-design-bundle-title"] > .buy-button:hover { background: var(--cta-hover); color: var(--cta-text); transform: translateY(-1px); }
+.product-card[aria-labelledby="cozy-corner-design-bundle-title"] > .checkout-note { text-align: center; font-size: 0.8rem; color: var(--ink-muted); margin-top: 0.6rem; margin-bottom: 1.65rem; }
+
+/* Cozy Corner Buy button spans the full card width (card has no body padding) */
+.product-card[aria-labelledby="cozy-corner-design-bundle-title"] > .buy-button { margin-left: 0; margin-right: 0; border-radius: 0 0 calc(var(--radius-lg) - 1px) calc(var(--radius-lg) - 1px); }
+.product-card[aria-labelledby="cozy-corner-design-bundle-title"] > .buy-button + .checkout-note { display: block; }
