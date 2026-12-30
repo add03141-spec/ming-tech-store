@@ -54,15 +54,24 @@ https://add03141-spec.github.io/ming-tech-store/
    Checkout: https://buy.polar.sh/polar_cl_bTgXjtK63CqY3okLdMgcfP3AuTLllKG6bavaN2P9cA7  
    Preview: `assets/pins/freelancer-tax-tracker-15.jpg`
 
+### Printables & Clipart
+
+13. **Valentine's Day Watercolor Clipart Pack** — $11 USD (One-time purchase, instant `.zip` download via Polar.sh, commercial and personal use for your own crafts and client designs; no resale, sharing, sublicensing, or redistribution of the files themselves; 24 files)  
+   Checkout: https://buy.polar.sh/polar_cl_hr5U1Y39AupMjHDi48GwuhHeJeH2sQRHoEDjy32poIc  
+   Preview: `assets/pins/valentine-clipart-11.jpg`
+14. **Vintage Botanical Junk Journal Printable Kit** — $12 USD (One-time purchase, instant `.zip` download via Polar.sh, commercial and personal use for your own crafts and client designs; no resale, sharing, sublicensing, or redistribution of the files themselves; 24 files)  
+   Checkout: https://buy.polar.sh/polar_cl_DBo6E86aRFYarhIZYPIQC7nCMJX8AjngygMwT2JDS73  
+   Preview: `assets/pins/vintage-botanical-ephemera-12.jpg`
+
 ## Structure
 
-- `index.html` — Responsive landing page (brand header, hero, 12 product showcase cards in five categories with Polar.sh checkout links, Pin Preview Gallery (14 images), highlights, FAQ, footer)
+- `index.html` — Responsive landing page (brand header, hero, 14 product showcase cards in six categories with Polar.sh checkout links, Pin Preview Gallery (16 images), highlights, FAQ, footer)
 - `css/style.css` — Warm Editorial Paper & Deep Ink design system matching the sister sites, mobile-first for Pinterest traffic
 - `js/main.js` — Minimal mobile menu toggle and copyright year helper
 - `favicon.svg` — Brand SVG favicon
 - `robots.txt` & `sitemap.xml` — Basic SEO files
 - `.nojekyll` — Direct static serving on GitHub Pages
-- `assets/pins/` — All fourteen Pin images (self-contained)
+- `assets/pins/` — All sixteen Pin images (self-contained)
 
 ## Deployment
 
