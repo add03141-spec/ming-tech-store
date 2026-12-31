@@ -94,15 +94,19 @@ https://add03141-spec.github.io/ming-tech-store/
    Checkout: https://addictor68.gumroad.com/l/esuum  
    Preview: `assets/pins/first-time-homeowner-calm-maintenance-system-7.jpg`
 
+25. **The Homeowner's Calm Energy-Saving System** — $6.99 USD (one-time purchase, instant EPUB + 59-page PDF download via Gumroad; personal use only; no resale or redistribution)  
+   Checkout: https://addictor68.gumroad.com/l/cpqhot  
+   Preview: `assets/pins/homeowner-calm-energy-saving-system-7.jpg`
+
 ## Structure
 
-- `index.html` — Responsive landing page (brand header, hero, 24 product showcase cards in eight categories with Gumroad checkout links, Pin Preview Gallery (22 images), highlights, FAQ, footer)
+- `index.html` — Responsive landing page (brand header, hero, 25 product showcase cards in eight categories with Gumroad checkout links, Pin Preview Gallery (23 images), highlights, FAQ, footer)
 - `css/style.css` — Warm Editorial Paper & Deep Ink design system matching the sister sites, mobile-first for Pinterest traffic
 - `js/main.js` — Minimal mobile menu toggle and copyright year helper
 - `favicon.svg` — Brand SVG favicon
 - `robots.txt` & `sitemap.xml` — Basic SEO files
 - `.nojekyll` — Direct static serving on GitHub Pages
-- `assets/pins/` — All twenty-two Pin images (self-contained)
+- `assets/pins/` — All twenty-three Pin images (self-contained)
 
 ## Deployment
 
