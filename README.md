@@ -75,6 +75,13 @@ https://add03141-spec.github.io/ming-tech-store/
    Checkout: https://addictor68.gumroad.com/l/hcsjr  
    Preview: `assets/pins/vintage-paris-travel-ephemera-kit-12.jpg`
 
+20. **Cozy Corner Design Bundle — 40 Print-on-Demand PNG Designs** — $14 USD (One-time purchase, instant `.zip` download via Gumroad, personal and commercial printing; no resale or redistribution of the original files; no trademark registration)  
+   Checkout: https://addictor68.gumroad.com/l/oppyl  
+   Preview: `assets/cozy-corner-design-bundle.png`
+21. **Cozy Corner Design Bundle 2 — 30 Print-on-Demand PNG Designs** — $14 USD (One-time purchase, instant `.zip` download via Gumroad, personal and commercial printing; no resale or redistribution of the original PNG files)  
+   Checkout: https://addictor68.gumroad.com/l/ltreub  
+   Preview: `assets/cozy-corner-design-bundle-2.png`
+
 ### Fonts & Typography
 
 18. **Linden Serif — Editorial Display Font Family** — $12 USD (One-time purchase, instant `.zip` download via Gumroad, commercial and personal use for unlimited personal and client projects, logos, print goods, merchandise, and website or app embedding; no resale, sharing, sublicensing, or redistribution of the font files themselves; 13 files)  
@@ -83,7 +90,7 @@ https://add03141-spec.github.io/ming-tech-store/
 
 ## Structure
 
-- `index.html` — Responsive landing page (brand header, hero, 20 product showcase cards in seven categories with Gumroad checkout links, Pin Preview Gallery (21 images), highlights, FAQ, footer)
+- `index.html` — Responsive landing page (brand header, hero, 21 product showcase cards in seven categories with Gumroad checkout links, Pin Preview Gallery (21 images), highlights, FAQ, footer)
 - `css/style.css` — Warm Editorial Paper & Deep Ink design system matching the sister sites, mobile-first for Pinterest traffic
 - `js/main.js` — Minimal mobile menu toggle and copyright year helper
 - `favicon.svg` — Brand SVG favicon
