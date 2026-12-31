@@ -1218,3 +1218,15 @@ code {
 /* Cozy Corner Buy button spans the full card width (card has no body padding) */
 .product-card[aria-labelledby="cozy-corner-design-bundle-title"] > .buy-button { margin-left: 0; margin-right: 0; border-radius: 0 0 calc(var(--radius-lg) - 1px) calc(var(--radius-lg) - 1px); }
 .product-card[aria-labelledby="cozy-corner-design-bundle-title"] > .buy-button + .checkout-note { display: block; }
+
+/* Ebooks: full-width purchase button on mobile */
+@media (max-width: 767px) {
+  #homeowner-calm-energy-saving-system a.btn-buy {
+    display: flex;
+    width: 100%;
+    box-sizing: border-box;
+    justify-content: center;
+    align-items: center;
+    min-height: 48px;
+  }
+}
