@@ -71,6 +71,9 @@ https://add03141-spec.github.io/ming-tech-store/
 17. **Spring Wedding Watercolor Floral Clipart Bundle** — $11 USD (One-time purchase, instant `.zip` download via Gumroad, commercial and personal use for wedding stationery, cards, stickers, print-on-demand goods, packaging, and client designs; no resale, sharing, sublicensing, or redistribution of the digital clipart files themselves; 30 files)  
    Checkout: https://addictor68.gumroad.com/l/quukfz  
    Preview: `assets/pins/spring-wedding-watercolor-floral-clipart-11.jpg`
+19. **Vintage Paris & Grand Tour Travel Ephemera Junk Journal Kit** — $12 USD (One-time purchase, instant `.zip` download via Gumroad, personal and small commercial use: print unlimited times and sell finished handmade journals and crafts; no resale, sharing, or redistribution of the digital files themselves; 48 files)  
+   Checkout: https://addictor68.gumroad.com/l/hcsjr  
+   Preview: `assets/pins/vintage-paris-travel-ephemera-kit-12.jpg`
 
 ### Fonts & Typography
 
@@ -80,13 +83,13 @@ https://add03141-spec.github.io/ming-tech-store/
 
 ## Structure
 
-- `index.html` — Responsive landing page (brand header, hero, 19 product showcase cards in seven categories with Gumroad checkout links, Pin Preview Gallery (20 images), highlights, FAQ, footer)
+- `index.html` — Responsive landing page (brand header, hero, 20 product showcase cards in seven categories with Gumroad checkout links, Pin Preview Gallery (21 images), highlights, FAQ, footer)
 - `css/style.css` — Warm Editorial Paper & Deep Ink design system matching the sister sites, mobile-first for Pinterest traffic
 - `js/main.js` — Minimal mobile menu toggle and copyright year helper
 - `favicon.svg` — Brand SVG favicon
 - `robots.txt` & `sitemap.xml` — Basic SEO files
 - `.nojekyll` — Direct static serving on GitHub Pages
-- `assets/pins/` — All twenty Pin images (self-contained)
+- `assets/pins/` — All twenty-one Pin images (self-contained)
 
 ## Deployment
 
