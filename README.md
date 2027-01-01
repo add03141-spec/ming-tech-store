@@ -98,15 +98,19 @@ https://add03141-spec.github.io/ming-tech-store/
    Checkout: https://addictor68.gumroad.com/l/cpqhot  
    Preview: `assets/pins/homeowner-calm-energy-saving-system-7.jpg`
 
+26. **The Everyday Calm Decluttering System** — $6.99 USD (one-time purchase, instant EPUB + 56-page PDF download via Gumroad; personal use only; no resale or redistribution)  
+   Checkout: https://addictor68.gumroad.com/l/tdiaok  
+   Preview: `assets/pins/everyday-calm-decluttering-system-8.jpg`
+
 ## Structure
 
-- `index.html` — Responsive landing page (brand header, hero, 25 product showcase cards in eight categories with Gumroad checkout links, Pin Preview Gallery (23 images), highlights, FAQ, footer)
+- `index.html` — Responsive landing page (brand header, hero, 26 product showcase cards in eight categories with Gumroad checkout links, Pin Preview Gallery (24 images), highlights, FAQ, footer)
 - `css/style.css` — Warm Editorial Paper & Deep Ink design system matching the sister sites, mobile-first for Pinterest traffic
 - `js/main.js` — Minimal mobile menu toggle and copyright year helper
 - `favicon.svg` — Brand SVG favicon
 - `robots.txt` & `sitemap.xml` — Basic SEO files
 - `.nojekyll` — Direct static serving on GitHub Pages
-- `assets/pins/` — All twenty-three Pin images (self-contained)
+- `assets/pins/` — All twenty-four Pin images (self-contained)
 
 ## Deployment
 
