@@ -1230,3 +1230,15 @@ code {
     min-height: 48px;
   }
 }
+
+/* Ebooks: full-width purchase button on mobile */
+@media (max-width: 767px) {
+  #everyday-calm-decluttering-system a.btn-buy {
+    display: flex;
+    width: 100%;
+    box-sizing: border-box;
+    justify-content: center;
+    align-items: center;
+    min-height: 48px;
+  }
+}
